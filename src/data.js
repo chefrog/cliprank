@@ -1,0 +1,20 @@
+export const clippers = [
+  { id: "zl", av: "ZL", bg: "#2a1535", c: "#e879f9", name: "Zero Latency", tier: "GOAT", handle: "@zerolatency", niches: ["Gaming", "IRL"], score: 842, clips: 312, hit: "78%", avg: "2.4M", best: "8.1M", rank: 1, progress: 96, next: "Highest tier achieved", r1: "$90", r2: "$1,000/mo", r3: "$5 CPM", avail: "Open to work", availColor: "#22c55e", turn: "24 hours" },
+  { id: "fp", av: "FP", bg: "#1f1a0e", c: "#f5a623", name: "Frame Palette", tier: "Platinum", handle: "@framepalette", niches: ["Podcast", "Gaming"], score: 795, clips: 201, hit: "71%", avg: "1.6M", best: "5.2M", rank: 2, progress: 74, next: "Score 900+ for GOAT", r1: "$75", r2: "$800/mo", r3: "$4 CPM", avail: "Open to work", availColor: "#22c55e", turn: "48 hours" },
+  { id: "cm", av: "CM", bg: "#0e1a14", c: "#3fcf8e", name: "Clip Monkey", tier: "Gold", handle: "@clipmonkey", niches: ["Sports", "IRL"], score: 763, clips: 445, hit: "66%", avg: "980K", best: "3.8M", rank: 3, progress: 58, next: "Score 800+ for Platinum", r1: "$50", r2: "$600/mo", r3: "$3 CPM", avail: "Full roster", availColor: "#f5a623", turn: "12 hours" },
+  { id: "no", av: "NO", bg: "#0e1e2a", c: "#7dd3fc", name: "Night Owl", tier: "Gold", handle: "@nightowl", niches: ["Gaming", "Comedy"], score: 738, clips: 178, hit: "61%", avg: "720K", best: "2.9M", rank: 4, progress: 48, next: "Score 800+ for Platinum", r1: "$45", r2: "$500/mo", r3: "—", avail: "Open to work", availColor: "#22c55e", turn: "36 hours" },
+  { id: "tb", av: "TB", bg: "#1f1a0e", c: "#facc15", name: "Tape Bender", tier: "Gold", handle: "@tapebender", niches: ["IRL", "Sports"], score: 699, clips: 290, hit: "58%", avg: "540K", best: "2.1M", rank: 5, progress: 40, next: "Score 800+ for Platinum", r1: "$40", r2: "$450/mo", r3: "$2.50 CPM", avail: "1 spot left", availColor: "#f5a623", turn: "24 hours" },
+  { id: "mc", av: "MC", bg: "#1a1535", c: "#a78bfa", name: "Midnight Cut", tier: "Gold", handle: "@midnightcut", niches: ["Music", "IRL"], score: 660, clips: 134, hit: "54%", avg: "410K", best: "1.7M", rank: 6, progress: 32, next: "Score 800+ for Platinum", r1: "$35", r2: "$400/mo", r3: "$2 CPM", avail: "Open to work", availColor: "#22c55e", turn: "48 hours" },
+  { id: "sp", av: "S",  bg: "#1a0e0e", c: "#f87171", name: "Splice", tier: "Gold", handle: "@splice", niches: ["Gaming"], score: 642, clips: 98, hit: "49%", avg: "280K", best: "1.2M", rank: 7, progress: 26, next: "Score 800+ for Platinum", r1: "$30", r2: "$350/mo", r3: "—", avail: "Open to work", availColor: "#22c55e", turn: "24 hours" },
+  { id: "tf", av: "TF", bg: "#0e1e1a", c: "#5eead4", name: "Tiny Frame", tier: "Silver", handle: "@tinyframe", niches: ["Podcast", "Finance"], score: 618, clips: 67, hit: "46%", avg: "195K", best: "890K", rank: 8, progress: 20, next: "Score 700+ for Gold", r1: "$25", r2: "$280/mo", r3: "$1.50 CPM", avail: "Open to work", availColor: "#22c55e", turn: "48 hours" },
+  { id: "er", av: "ER", bg: "#1a0e14", c: "#f472b6", name: "Echo Reel", tier: "Silver", handle: "@echoreel", niches: ["IRL", "Comedy"], score: 577, clips: 112, hit: "42%", avg: "145K", best: "620K", rank: 9, progress: 14, next: "Score 700+ for Gold", r1: "$20", r2: "$240/mo", r3: "—", avail: "Open to work", availColor: "#22c55e", turn: "36 hours" },
+  { id: "bc", av: "BC", bg: "#0e1a1e", c: "#67e8f9", name: "Byte Craft", tier: "Silver", handle: "@bytecraft", niches: ["Gaming", "Sports"], score: 526, clips: 54, hit: "36%", avg: "88K", best: "410K", rank: 10, progress: 8, next: "Score 700+ for Gold", r1: "$15", r2: "$200/mo", r3: "—", avail: "Open to work", availColor: "#22c55e", turn: "24 hours" },
+];
+
+export const tierColors = {
+  GOAT:     { bg: "rgba(168,85,247,0.15)",  color: "#c084fc", border: "rgba(168,85,247,0.3)" },
+  Platinum: { bg: "rgba(56,189,248,0.1)",   color: "#7dd3fc", border: "rgba(56,189,248,0.25)" },
+  Gold:     { bg: "rgba(245,166,35,0.1)",   color: "#f5a623", border: "rgba(245,166,35,0.25)" },
+  Silver:   { bg: "rgba(155,155,155,0.1)",  color: "#9b9b9b", border: "rgba(155,155,155,0.2)" },
+  Bronze:   { bg: "rgba(205,127,50,0.1)",   color: "#cd7f32", border: "rgba(205,127,50,0.2)" },
+};
